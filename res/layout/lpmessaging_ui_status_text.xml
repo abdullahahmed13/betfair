@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_divider" android:layout_marginRight="@dimen/margin_regular"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/small_text_size" android:textStyle="bold" android:textColor="@color/consumer_bubble_state_text_color" android:id="@id/lpui_message_state_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_half" android:text="sending" android:contentDescription="" app:font_name="@string/custom_font_name_conversation_feed" />
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/small_text_size" android:textColor="@color/consumer_bubble_timestamp_text_color" android:id="@id/lpui_message_timestamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10:10" app:font_name="@string/custom_font_name_conversation_feed" />
+</LinearLayout>

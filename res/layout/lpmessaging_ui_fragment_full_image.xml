@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/conversation_background" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/lpui_full_image_progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.liveperson.infra.ui.view.ui.TouchImageView android:id="@id/lpui_full_image_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@string/lp_accessibility_full_image" />
+</FrameLayout>

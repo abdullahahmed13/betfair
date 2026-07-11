@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:paddingTop="32.0dip" android:layout_width="280.0dip" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/channel_capture_title" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ua_channel_notification_ticker" />
+    <TextView android:ellipsize="end" android:id="@id/channel_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+    <LinearLayout android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/share_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/ua_notification_button_share" android:layout_weight="0.33" style="?android:borderlessButtonStyle" />
+        <Button android:id="@id/copy_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/ua_notification_button_copy" android:layout_weight="0.33" style="?android:borderlessButtonStyle" />
+        <Button android:enabled="false" android:id="@id/open_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/ua_open" android:layout_weight="0.33" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+    <ListView android:id="@id/channel_information" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

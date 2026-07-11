@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="@dimen/lpui_message_image_size" android:layout_height="@dimen/lpui_message_image_size" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/lpui_message_image" android:layout_width="@dimen/lpui_message_image_size" android:layout_height="@dimen/lpui_message_image_size" android:contentDescription="@string/lp_accessibility_image" />
+    <ImageView android:layout_gravity="center" android:id="@id/lpui_message_status_image" android:visibility="invisible" android:layout_width="@dimen/lpui_message_status_image_size" android:layout_height="@dimen/lpui_message_status_image_size" android:elevation="@dimen/margin_half" app:srcCompat="@drawable/lpmessaging_ui_image_download" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/lpui_message_progress_bar_image" android:visibility="invisible" android:layout_width="@dimen/lpui_message_status_image_size" android:layout_height="@dimen/lpui_message_status_image_size" app:srcCompat="@drawable/lpmessaging_ui_image_progress_bar" style="?android:progressBarStyleSmall" />
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_mode_menu_copy" android:title="@string/lp_menu_copy" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_more_vert_black_24dp" android:id="@id/action_mode_menu_more" android:title="@string/lp_menu_more" app:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_mode_more_menu_share" android:title="@string/lp_menu_share" app:showAsAction="never" />
+            <item android:id="@id/action_mode_more_menu_save" android:title="@string/lp_menu_save" app:showAsAction="never" />
+        </menu>
+    </item>
+</menu>

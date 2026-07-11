@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.liveperson.infra.messaging_ui.toolbar.SecuredFormToolBar android:id="@id/lpmessaging_ui_toolbar_pci" android:background="@color/lp_colorPrimary" android:layout_width="fill_parent" android:layout_height="?android:actionBarSize" android:importantForAccessibility="yes" android:elevation="@dimen/margin_half"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/xlarge_text_size" android:textColor="#ff000000" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/lpui_toolbar_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margin_half" android:maxLines="1" android:layout_marginStart="@dimen/margin_half" app:font_name="@string/custom_font_name_non_conversation_feed" />
+</com.liveperson.infra.messaging_ui.toolbar.SecuredFormToolBar>

@@ -1,0 +1,76 @@
+.class public final Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/annotation/Keep;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder$a;,
+        Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder$b;
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder$b;
+
+.field private static final TAG_STATUS_AMOUNT_OF_MONEY:Ljava/lang/String; = "AMT"
+
+.field private static final TAG_STATUS_CURRENCY:Ljava/lang/String; = "CCY"
+
+.field private static final TAG_STATUS_MARKET_NAME:Ljava/lang/String; = "MN"
+
+
+# instance fields
+.field private final notificationMessageSaco:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder$b;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder$b;-><init>(Lkotlin/jvm/internal/f;)V
+
+    sput-object v0, Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder;->Companion:Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder$b;
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder;->notificationMessageSaco:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/String;Lkotlin/jvm/internal/f;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1}, Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getNotificationMessageSaco()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/paddypowerbetfair/data/factory/model/UaMessageStatusBuilder;->notificationMessageSaco:Ljava/lang/String;
+
+    return-object v0
+.end method

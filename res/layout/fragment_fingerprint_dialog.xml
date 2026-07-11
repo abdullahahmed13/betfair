@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/DialogTitle" android:id="@id/text_fingerprint_dialog_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Base.DialogWindowTitleBackground.AppCompat" />
+    <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/progress_bar_fingerprint_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/md_notitle_vertical_padding_more" android:layout_marginBottom="@dimen/md_notitle_vertical_padding_more" />
+    </FrameLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <include android:visibility="gone" layout="@layout/fingerprint_dialog_content" />
+    </FrameLayout>
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/buttonPanel" android:paddingTop="@dimen/md_button_padding_vertical" android:paddingBottom="@dimen/md_button_padding_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/md_button_padding_frame_side" android:paddingEnd="@dimen/md_button_padding_frame_side" style="?android:buttonBarStyle">
+        <Space android:id="@id/spacer" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <Button android:theme="@style/betfairDialogActionButton" android:id="@id/button_fingerprint_negative" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_fingerprint_cancel" style="?android:buttonBarNegativeButtonStyle" />
+        <Button android:theme="@style/betfairDialogActionButton" android:id="@id/button_fingerprint_positive" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:buttonBarPositiveButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

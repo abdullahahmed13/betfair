@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="right" android:orientation="vertical" android:background="@drawable/lpmessaging_ui_background_color_selector" android:padding="@dimen/margin_half" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_sextuple" android:layout_marginEnd="@dimen/margin_sextuple"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/small_text_size" android:textColor="@color/conversation_controller_message_text_color" android:gravity="center" android:id="@id/lpui_message_text" android:padding="@dimen/margin_half" android:layout_width="fill_parent" android:layout_height="wrap_content" app:font_name="@string/custom_font_name_conversation_feed" />
+</LinearLayout>

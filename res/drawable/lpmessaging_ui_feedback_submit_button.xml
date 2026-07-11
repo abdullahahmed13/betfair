@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/feedback_fragment_submit_btn_enabled" />
+    <stroke android:width="@dimen/feedback_fragment_submit_btn_stroke_width_enabled" android:color="@color/feedback_fragment_submit_btn_stroke_enabled" />
+    <padding android:left="10.0dip" android:top="10.0dip" android:right="10.0dip" android:bottom="10.0dip" />
+    <corners android:radius="@dimen/button_corner_radius" />
+</shape>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="other">" %1$s days"</item>
+        <item quantity="one">" %1$s day"</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="other">" %1$s hours"</item>
+        <item quantity="one">" %1$s hour"</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="other">" %1$s minutes"</item>
+        <item quantity="one">" %1$s minute"</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="other">%1$d UNREAD MESSAGES</item>
+        <item quantity="one">%1$d UNREAD MESSAGE</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="other">%1$d selected</item>
+        <item quantity="one">%1$d selected</item>
+    </plurals>
+</resources>

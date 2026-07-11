@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/lpui_avatar_layout" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/lpui_toolbar_agent_avatar" android:background="@drawable/lpinfra_ui_avatar_bubble_shape" android:layout_width="@dimen/lp_avatar_size" android:layout_height="@dimen/lp_avatar_size" android:contentDescription="@string/lp_accessibility_agent_icon" />
+        <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/xlarge_text_size" android:textColor="@color/lp_brand_header_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/lpui_toolbar_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/margin_half" android:maxLines="1" android:layout_marginStart="@dimen/margin_half" app:font_name="@string/custom_font_name_non_conversation_feed" />
+    </LinearLayout>
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/small_text_size" android:textColor="#ff9b9b9b" android:gravity="center_horizontal" android:id="@id/lpui_toolbar_typing" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lp_is_typing" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:contentDescription="@string/lp_is_typing" app:font_name="@string/custom_font_name_non_conversation_feed" />
+</merge>

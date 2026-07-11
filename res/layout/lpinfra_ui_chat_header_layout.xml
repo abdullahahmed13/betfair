@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/lpui_header_raw" android:background="@drawable/lpinfra_ui_bg_recycler_header" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/sticky_timestamp_margin_top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/sticky_timestamp_text_size" android:textColor="@color/lp_header_text_color" android:id="@id/lpui_message_text" android:background="@drawable/lpinfra_ui_chat_header_rect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TODAY 01:34 PM" android:layout_centerInParent="true" app:font_name="@string/custom_font_name_conversation_feed" />
+</RelativeLayout>
